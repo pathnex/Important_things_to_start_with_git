@@ -38,9 +38,13 @@ vim coding\ Practice/Day01-02-Jul-2026.txt
 # Folder structure:
 # Batch_Name_Pathnex/
  ├── timings/
- │     └── Day01-06-Dec-2025.txt
+ │     └── Day01-02-Jul-2026.txt
+ │     └── Day02-03-Jul-2026.txt
+ │     └── Day03-04-Jul-2026.txt
  └── coding practice/
-       └── Day01-06-Dec-2025.txt
+       └── Day01-02-Jul-2026.txt
+       └── Day02-03-Jul-2026.txt
+       └── Day03-04-Jul-2026.txt
 
 
 ## Sample of timings file
