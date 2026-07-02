@@ -24,15 +24,15 @@ cd Batch_Name_Pathnex
 
 Step 2 — Create two folders
 mkdir timings
-mkdir "coding practice"
+mkdir coding\ practice
 
 Step 3 — Create today’s files
 # Example file name: Day01-06-Dec-2025
 # Inside timings:
-vim timings/Day01-06-Dec-2025.txt
+vim timings/Day01-02-Jul-2026.txt
 
 # Inside coding practice:
-vim Coding\ Practice/Day01-06-Dec-2025.txt
+vim coding\ Practice/Day01-02-Jul-2026.txt
 # Add your content and save
 
 # Folder structure:
