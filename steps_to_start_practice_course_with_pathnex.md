@@ -4,7 +4,7 @@
 # 1. Go to [github.com](https://github.com)
 # 2. Login
 # 3. Click `+` (top right) → New repository
-# 4. Repository name: `Batch_Name_Pathnex` (e.g., `Dec2025_Neeraj_Pathnex`)
+# 4. Repository name: `Batch_Name_Pathnex` (e.g., `Jul2026_Neeraj_Pathnex`)
 # 5. Select **Public**
 # 6. **DO NOT** add README (optional)
 # 7. Click **Create repository**
